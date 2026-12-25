@@ -1,6 +1,6 @@
 # pick-one: 딱 하나 골라줘
 
-"야식 뭐 먹지", "이거 살까 말까", "주말에 어디 가지"처럼 결정을 못 하고 있을 때 쓰는 Claude 스킬입니다. 짧고 직설적인 질문으로 후보를 좁힌 뒤 1위부터 4위까지 권하고, 그중 하나를 고르면 끝납니다.
+"야식 뭐 먹지", "이거 살까 말까", "주말에 어디 가지"처럼 결정을 못 하고 있을 때 쓰는 AI 스킬입니다. Claude용으로 만들었고 ChatGPT와 Gemini에서도 쓸 수 있습니다. 짧고 직설적인 질문으로 후보를 좁힌 뒤 1위부터 4위까지 권하고, 그중 하나를 고르면 끝납니다.
 
 *A Korean-language Claude skill that helps you stop dithering: it asks a few direct questions, ranks up to four options, and lets you pick one.*
 
@@ -26,7 +26,7 @@ Claude   치킨이랑 국밥 중에 지금 하나만 시킨다면요?      → �
 - **마음에 안 들면** 종류나 조건부터 다시 고를 수 있습니다.
 - **원하면** 결정을 휴대폰으로 보기 좋은 인포그래픽 한 장으로 정리합니다.
 
-## 설치
+## Claude Code에 설치
 
 Claude Code에서 아래 두 줄을 차례로 입력하세요.
 
@@ -49,6 +49,24 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 ```
 
 플러그인으로 설치했다면 `/pick-one:pick-one`으로 표시될 수 있습니다. "뭐 먹지"처럼 그냥 말해도 스킬이 켜질 수 있습니다.
+
+## ChatGPT와 Gemini에서 쓰기
+
+스킬 내용이 한국어 지시문이라 다른 AI에서도 쓸 수 있습니다. [SKILL.md](skills/pick-one/SKILL.md) 파일 하나만 내려받으세요. 아래 방법은 2026년 12월 25일에 안내 문서로 확인했으며, 직접 실행해 본 것은 아닙니다.
+
+| 어디서 | 방법 |
+|---|---|
+| Gemini 앱 (만 18세 이상 개인 계정, 무료 가능) | PC 웹에서 Customize > Skills > Create > Upload로 `SKILL.md` 올리기 |
+| ChatGPT Business, Enterprise, Edu | Plugins > Plugin Directory > Skills > Add > Upload from your computer |
+| ChatGPT 무료, Plus 등 | 프로젝트를 만들어 `SKILL.md`를 파일로 넣고, 지침에 "SKILL.md를 따라줘"라고 적기 |
+
+올린 뒤에는 "pick-one 스킬로 야식 골라줘"처럼 말하세요.
+
+- 선택 버튼 대신 번호가 붙은 글로 물어볼 수 있습니다.
+- 가게와 가격을 찾으려면 웹 검색이 되는 상태여야 합니다.
+- 인포그래픽은 AI마다 모양이 다르고, 한글이나 숫자가 틀릴 수 있으니 확인하세요.
+
+참고: [OpenAI 스킬 안내](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Google 스킬 안내](https://support.google.com/gemini/answer/17094296), [ChatGPT 프로젝트 방법(외부 글)](https://creatorskills.co/blog/how-to-install-chatgpt-skills)
 
 ## 알아둘 점
 
