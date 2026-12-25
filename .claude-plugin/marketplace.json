@@ -1,12 +1,12 @@
 {
   "name": "pick-one",
-  "description": "결정을 도와주는 한국어 스킬 pick-one",
+  "description": "결정을 도와주는 스킬 pick-one (Korean and English)",
   "owner": { "name": "ksy8624", "url": "https://github.com/ksy8624" },
   "plugins": [
     {
       "name": "pick-one",
       "source": "./",
-      "description": "뭐 먹지, 살까 말까처럼 결정을 못 하고 있을 때 하나를 고르게 도와줍니다"
+      "description": "뭐 먹지, 살까 말까처럼 결정을 못 하고 있을 때 하나를 고르게 도와줍니다. Helps you pick one thing when you can't decide"
     }
   ]
 }

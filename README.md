@@ -1,8 +1,10 @@
 # pick-one: 딱 하나 골라줘
 
+한국어 | [English](README.en.md)
+
 "야식 뭐 먹지", "이거 살까 말까", "주말에 어디 가지"처럼 결정을 못 하고 있을 때 쓰는 AI 스킬입니다. Claude용으로 만들었고 ChatGPT와 Gemini에서도 쓸 수 있습니다. 짧고 직설적인 질문으로 후보를 좁힌 뒤 1위부터 4위까지 권하고, 그중 하나를 고르면 끝납니다.
 
-*A Korean-language Claude skill that helps you stop dithering: it asks a few direct questions, ranks up to four options, and lets you pick one.*
+*An English version is included too: see [README.en.md](README.en.md).*
 
 ## 이렇게 진행돼요
 
