@@ -102,6 +102,14 @@ Then use the question tool to ask "Which one do you want?" and list 1st to 4th i
 
 For the option they picked only, briefly give the next step (what to search for in the delivery app, a phone number) and anything you couldn't confirm. If they pick 2nd to 4th, don't push 1st again. Then go to the infographic question in section 6.
 
+Always include 2 to 4 links they can tap right away. Whether or not you make an infographic, include the same links in the last message that closes the conversation.
+
+- Food: the place on a map or a map search, the delivery app, the restaurant's official menu or store finder
+- Purchase: the official product page and the store page where you checked the price. If the decision is to wait or not to buy, a page for watching the price or a repair guide
+- Activity or trip: the official page of the place or hotel, the booking page, a map
+- Use only addresses you found in a search or opened yourself. Never guess an address. If you couldn't confirm one, give a search term instead.
+- Say what each link opens, such as "Nearby branches on Google Maps", not "here". Keep these apart from the links to your sources.
+
 ### If nothing fits, go back
 
 If they write a different answer, go back to the stage it points to. If they name something specific, treat it as a strong signal of what they really want.
