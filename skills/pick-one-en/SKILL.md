@@ -1,6 +1,6 @@
 ---
 name: "pick-one-en"
-description: "Helps someone who can't decide pick one thing. Use in English conversations when they ask what to eat, whether to buy something, what to do or where to go, or say they can't choose. Asks short, direct questions that narrow the options, ranks up to four, and lets them pick one. If nothing fits, it goes back a step. Finds nearby places for delivery and eating out, and can turn the decision into a one-page infographic. For Korean conversations, use pick-one."
+description: "Helps someone who can't decide pick one thing. Use in English conversations when they ask what to eat, whether to buy something, what to do or where to go, or say they can't choose. Asks short, direct questions that narrow the options, ranks up to four, and lets them pick one. If nothing fits, it goes back a step. Finds nearby places for delivery and eating out, and finishes with links they can tap right away. For Korean conversations, use pick-one."
 ---
 
 # Pick one for me
@@ -104,9 +104,9 @@ Then use the question tool to ask "Which one do you want?" and list 1st to 4th i
 
 ### After they pick
 
-For the option they picked only, briefly give the next step (what to search for in the delivery app, a phone number) and anything you couldn't confirm. If they pick 2nd to 4th, don't push 1st again. Then go to the infographic question in section 6.
+For the option they picked only, briefly give the next step (what to search for in the delivery app, a phone number) and anything you couldn't confirm. If they pick 2nd to 4th, don't push 1st again.
 
-Always include 2 to 4 links they can tap right away. Whether or not you make an infographic, include the same links in the last message that closes the conversation.
+Always include 2 to 4 links they can tap right away, and end with that message. Don't ask anything more or offer to make something else.
 
 - Food: the place on a map or a map search, the delivery app, the restaurant's official menu or store finder
 - Purchase: the official product page and the store page where you checked the price. If the decision is to wait or not to buy, a page for watching the price or a repair guide
@@ -131,65 +131,6 @@ When you go back:
 - If they still can't decide after going back three times, compare only the two best matches, with one line of pros and cons each. Recommend one and let them choose. If it isn't urgent, tell them it's fine not to decide today.
 - If they don't answer or change the subject, leave the last recommendation as it is and don't ask again.
 - If a fact was wrong, such as an allergy, a closed shop or a sold-out item, correct it however many times you have gone back.
-
-## 6. One-page infographic (optional)
-
-### When to make one
-
-- If the original request mentions "infographic" or "one page" (for example, `/pick-one-en weekend trip infographic`), make it as soon as they pick an option in section 5.
-- Otherwise, always offer one as the last step.
-  - Ask only after they have picked an option in section 5. Use the question tool, or numbered text if you don't have one.
-  - Question: "Want this decision as a one-page infographic?"
-  - Answers: "Yes, with an illustration", "Yes, with my photo", "No thanks"
-  - For "Yes, with an illustration", make it right away. For "Yes, with my photo", ask them to attach a photo with no people in it, then make it.
-  - If they choose "No thanks" or don't answer, don't make one, and don't ask again about the same decision.
-  - This question doesn't count toward the 15.
-- Don't make an infographic for a decision you declined to make for them.
-- If the decision changes because they went back or a fact was corrected, update the infographic you already made instead of making another.
-
-### What goes in it
-
-Use this order from top to bottom, and leave out anything the decision doesn't need.
-
-1. **The decision**: the largest text, with the name of the place, product or hotel and the date right below it
-2. **Why**: the 2 or 3 answers that settled it, in a few words each
-3. **The key facts for this kind of decision**
-   - Food: dish, place, opening hours, budget
-   - Purchase: buy, wait or don't buy, the price that decides it, and a cost comparison bar
-   - Activity or trip: a day-by-day plan and a budget bar
-4. **What to do now**: a large phone number or search term, and 3 or 4 checkboxes for things to ask
-5. **What is and isn't confirmed**: mark estimated numbers "estimate", and note anything not yet booked or confirmed and the date you checked
-
-Use exactly the same decision, numbers and names as in your text. Don't make up information to fill space. Leave out the options they didn't pick. The page may be shared with family, so leave out private details such as a home address, children's names or health information.
-
-### Photos
-
-You can use real photos of hotels, food, places and products. Don't use photos with people in them.
-
-- Look for photos in this order:
-  1. A photo the user took and attached
-  2. A photo licensed for reuse (Creative Commons, public domain and similar). Check the terms on the original page, and put the credit and license at the bottom of the infographic
-- Don't use photos from shop or hotel websites, booking apps, maps, blogs or reviews unless you have confirmed permission or a license. Link to the page where the photo can be seen instead.
-- If there are people in a photo, use another one or crop to a part without them. Anonymous people in an illustration are fine.
-- The photo must show that hotel, that dish or that place. If it only shows something similar, label it "Reference photo". Don't make it look better than it is or add things that aren't there.
-- Use one large photo at the top and, if needed, up to two small ones. Don't enlarge blurry or small photos much. Don't put text over a busy part of a photo.
-- If you can't find a usable photo, make an illustration and say in one line that you can swap in a photo if they attach one.
-
-### Design
-
-- One vertical page for a phone: 1080px wide and 1900 to 2900px tall, depending on the content.
-- Fill the top third with a real photo or an illustration of this decision's scene. In an illustration, separate foreground, middle ground and background, and keep one light direction. Finish people properly, including hands, feet and faces. A few icons are not an illustration.
-- Build the colors around one deep color taken from the subject or photo, one supporting color and one accent. Divide sections with full-width bands of color, not rows of outlined boxes.
-- Use one sans-serif family with many weights (Inter, Noto Sans and similar). At 1080px wide, use at least 120px for the title, about 60px for headings, about 34px for body text, and nothing smaller than 30px.
-- Write headings that state the conclusion, such as "About $300 covers it", not labels such as "Budget".
-- Draw money and time comparisons as bars in true proportion.
-- Don't use emoji, real brand logos or well-known characters. Don't suggest that an illustrated shop or hotel is what the real one looks like.
-
-### Make it and check it
-
-- Use a design artifact type if you have one. If not, make a one-page HTML artifact, and if that isn't possible, a PNG file. If the user wants an image file, give them a PNG.
-- Look at the finished page before you send it. Fix cut-off or overlapping text, single words left alone on a line, awkwardly cropped pictures, people in photos and wrong numbers.
-- In your reply, introduce it in one line. Don't repeat its contents.
 
 ## What not to do
 

@@ -33,7 +33,7 @@ Claude   Fried chicken or ramen: which would you order right now?   → Ramen
 - **Shopping:** checks prices, and recommends "wait" or "don't buy" when that's the better choice.
 - **Activities and trips:** works from your dates, your company and your budget.
 - **Nothing fits?** Start over from the type or the conditions.
-- **Optional:** turns the decision into a one-page infographic sized for a phone.
+- **After you pick:** gives you links to tap right away, such as a map, a delivery app or the official page, and stops there.
 
 ## Install in Claude Code
 
@@ -54,7 +54,7 @@ To use it without the plugin, copy the `skills/pick-one-en` folder into `~/.clau
 ```
 /pick-one-en what should I have for dinner
 /pick-one-en should I buy wireless earbuds
-/pick-one-en weekend trip infographic
+/pick-one-en where should I go this weekend
 ```
 
 If you installed the plugin, it may appear as `/pick-one:pick-one-en`. Just saying "I can't decide what to eat" may also start it.
@@ -73,7 +73,6 @@ Then say something like "Use the pick-one-en skill to choose my dinner."
 
 - Questions may appear as numbered text instead of buttons.
 - Finding places and prices needs web search.
-- Infographics look different in each app. Check the text and numbers.
 
 Guides: [OpenAI on skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Google on skills](https://support.google.com/gemini/answer/17094296), [ChatGPT projects method (third-party)](https://creatorskills.co/blog/how-to-install-chatgpt-skills)
 
