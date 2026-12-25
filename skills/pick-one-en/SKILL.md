@@ -1,6 +1,6 @@
 ---
 name: "pick-one-en"
-description: "Helps someone who can't decide pick one thing. Use in English conversations when they ask what to eat, whether to buy something, what to do or where to go, or say they can't choose. Asks short, direct questions that narrow the options, ranks up to four, and lets them pick one. If nothing fits, it goes back a step. Finds nearby places for delivery and eating out, and finishes with a table of their choices and links they can tap right away. For Korean conversations, use pick-one."
+description: "Helps someone who can't decide pick one thing. Use in English conversations when they ask what to eat, whether to buy something, what to do or where to go, or say they can't choose. Asks short, direct questions that narrow the options, ranks up to four, and lets them pick one. If nothing fits, it goes back a step. Finds nearby places for delivery and eating out, and finishes with three sentences on why it fits and links they can tap right away. For Korean conversations, use pick-one."
 ---
 
 # Pick one for me
@@ -106,20 +106,16 @@ Then use the question tool to ask "Which one do you want?" and list 1st to 4th i
 
 For the option they picked only, briefly give the next step (what to search for in the delivery app, a phone number) and anything you couldn't confirm. If they pick 2nd to 4th, don't push 1st again.
 
-In the same message, add a table of their choices and then the links, and end there. Don't ask anything more or offer to make something else.
+In the same message, add the reasons and then the links, and end there. Don't ask anything more or offer to make something else.
 
-**Table of choices**
+**Why this one**: explain why their pick fits in exactly three sentences.
 
-| Stage | Question | Choice |
-|---|---|---|
-| Conditions | Budget | Under $20 |
-| Type | Kind of chicken | Fried, no sauce |
-| Details | Bones | Whole, bone-in |
-| **Final** | **Dish** | **The option they picked and its expected price** |
+1. How it matches the answers that decided it
+2. What makes it better than the other options, using facts you checked such as price, portion or specs
+3. Its weak point, and why it's still a good choice
 
-- Include only what you asked and they answered this time, one row each, in the order conditions, type, details, final. Don't fill in anything you didn't ask.
-- If they changed an answer, use the last one and briefly note what it was before (for example, "Under $20, raised by $3").
-- For answers they typed themselves, keep their wording.
+- Write it as running text, with no numbers or table. Don't list their answers step by step again.
+- If they pick 2nd to 4th, give the reasons for that one. Don't use anything you didn't ask or couldn't confirm as a reason.
 
 **Links**: always include 2 to 4 they can tap right away.
 

@@ -33,7 +33,7 @@ Claude   Fried chicken or ramen: which would you order right now?   → Ramen
 - **Shopping:** checks prices, and recommends "wait" or "don't buy" when that's the better choice.
 - **Activities and trips:** works from your dates, your company and your budget.
 - **Nothing fits?** Start over from the type or the conditions.
-- **After you pick:** shows your choices step by step in a table, gives you links to tap right away, such as a map, a delivery app or the official page, and stops there.
+- **After you pick:** explains in three sentences why it fits, gives you links to tap right away, such as a map, a delivery app or the official page, and stops there.
 
 ## Install in Claude Code
 
