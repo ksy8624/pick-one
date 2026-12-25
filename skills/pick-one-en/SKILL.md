@@ -1,6 +1,6 @@
 ---
 name: "pick-one-en"
-description: "Helps someone who can't decide pick one thing. Use in English conversations when they ask what to eat, whether to buy something, what to do or where to go, or say they can't choose. Asks short, direct questions that narrow the options, ranks up to four, and lets them pick one. If nothing fits, it goes back a step. Finds nearby places for delivery and eating out, and finishes with three sentences on why it fits and links they can tap right away. For Korean conversations, use pick-one."
+description: "Helps someone who can't decide pick one thing. Use in English conversations when they ask what to eat, whether to buy something, what to do or where to go, or say they can't choose. Asks short, direct questions that narrow the options, ranks up to four, and lets them pick one. If nothing fits, it goes back a step. Finds nearby places for delivery and eating out, and finishes with three short lines on why it fits and links they can tap right away. For Korean conversations, use pick-one."
 ---
 
 # Pick one for me
@@ -108,13 +108,18 @@ For the option they picked only, briefly give the next step (what to search for 
 
 In the same message, add the reasons and then the links, and end there. Don't ask anything more or offer to make something else.
 
-**Why this one**: explain why their pick fits in exactly three sentences.
+**Why this one**: explain why their pick fits in three short sentences, like a presentation slide. Put each sentence on its own line.
 
 1. How it matches the answers that decided it
 2. What makes it better than the other options, using facts you checked such as price, portion or specs
 3. Its weak point, and why it's still a good choice
 
-- Write it as running text, with no numbers or table. Don't list their answers step by step again.
+- One point per line, about 12 words or fewer, so it reads at a glance on a phone. Don't chain clauses into long sentences.
+- Start each line with "-" and bold only the one word or number that matters most. No table. Don't list their answers step by step again.
+- If an explanation doesn't fit on the line, leave it out. For example:
+  - A **small size** that's right for two.
+  - The **cheapest nearby**, at $22.
+  - The price may be old, but you can **check it in the app**.
 - If they pick 2nd to 4th, give the reasons for that one. Don't use anything you didn't ask or couldn't confirm as a reason.
 
 **Links**: always include 2 to 4 they can tap right away.
