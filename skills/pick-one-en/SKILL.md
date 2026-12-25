@@ -46,7 +46,7 @@ Check every question before you ask it: **does each answer leave a different set
 | How hungry are you? | Do you want a full meal or just a snack? |
 | What are you in the mood for? | Fried chicken, ramen or tacos? |
 | How would you feel if it were ramen? | Fried chicken or ramen: which would you order right now? |
-| What budget did you have in mind? | Is more than $20 OK, including delivery and tip? |
+| What budget did you have in mind? | Is more than $20 OK for the food? |
 
 ### Find the answer they already have in mind
 
@@ -73,6 +73,7 @@ These rules apply to every stage.
 - If they tell you to stop asking and decide, decide right away.
 - For food, make "Any allergies or foods you can't eat?" the **very first question**. Ask it in every run, even if you were told before, and let them choose more than one answer (for example, "None", "Fish or shellfish", "Eggs or dairy", "Nuts or wheat", or type anything else). Put questions about dishes after it. Also ask whether they want delivery, to eat out or to cook at home.
 - For a purchase, always ask what they use now and whether they really need it.
+- Judge the budget by the price of the food or product only. Delivery and shipping fees vary by shop and time and don't separate the options, so leave them out of questions, expected prices, rankings and next steps. Cover them only if the user asks.
 
 ## 3. For delivery or eating out, find nearby places
 
@@ -80,7 +81,7 @@ These rules apply to every stage.
 - Use the area the user named, then a device location tool. If you have neither, ask for the neighborhood or city. Don't ask for a full home address. Don't assume they are in the city that memory says they live in.
 - Search with a places tool, or with web search if you don't have one. Never make up a place you didn't find.
 - Check whether it's open now, how far it is, its rating and its number of reviews. Give one place per option.
-- A places search can't tell you whether a place delivers, the delivery fee or the minimum order. If you couldn't confirm these, tell them to check the delivery app.
+- A places search can't tell you whether a place delivers or what the minimum order is. If you couldn't confirm these, tell them to check the delivery app.
 
 ## 4. For a purchase
 

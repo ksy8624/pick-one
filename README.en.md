@@ -18,7 +18,7 @@ An example, not a real recommendation:
 ```
 You      /pick-one-en late-night food
 Claude   Fried chicken or ramen: which would you order right now?   → Ramen
-         Is more than $20 OK, including delivery and tip?           → Keep it under $20
+         Is more than $20 OK for the food?                          → Keep it under $20
          Spicy or not spicy?                                        → Spicy
 
          1st  Spicy miso ramen
@@ -79,7 +79,7 @@ Guides: [OpenAI on skills](https://help.openai.com/en/articles/20001066-skills-i
 
 ## Good to know
 
-- Finding places and prices needs a web or places search tool. Check delivery, fees and current prices yourself before you order.
+- Finding places and prices needs a web or places search tool. Check delivery and current prices yourself before you order. Expected prices don't include delivery or shipping fees.
 - It doesn't order, pay or book for you.
 - It doesn't make medical, investment or legal decisions for you.
 - If you have an allergy, always check the ingredients with the restaurant.
